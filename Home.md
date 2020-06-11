@@ -1,1 +1,2 @@
-Welcome to the python_samples wiki!
+
+[String noites](https://github.com/vivekbhadra/python_samples/wiki/String)
