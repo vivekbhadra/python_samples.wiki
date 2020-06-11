@@ -4,3 +4,4 @@ Useful methods:
 1. str.upper()
 1. str.lower()
 1. str.index()
+1. str.strip() - strips the leading and trailing white space characters from the string. 
