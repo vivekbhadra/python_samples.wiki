@@ -1,6 +1,6 @@
 Useful methods:
-len(str)
-str.count()
-str.upper()
-str.lower()
-index()
+1. len(str)
+1. str.count()
+1. str.upper()
+1. str.lower()
+1. str.index()
