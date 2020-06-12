@@ -1,4 +1,5 @@
-Useful methods:
+# Useful methods
+## Note none of the methods modifies the string it creates a new string. Strings are immutable. 
 1. len(str)
 1. str.count()
 1. str.upper()
